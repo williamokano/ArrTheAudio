@@ -1,7 +1,7 @@
 # Web framework
 fastapi==0.108.0
 uvicorn[standard]==0.25.0
-pydantic==2.5.3
+pydantic==2.12.5
 pydantic-settings==2.1.0
 
 # HTTP client (TMDB)
@@ -18,9 +18,9 @@ structlog==24.1.0
 click==8.1.7
 
 # Testing
-pytest==7.4.3
-pytest-asyncio==0.21.1
-pytest-cov==4.1.0
+pytest==8.4.2
+pytest-asyncio==1.3.0
+pytest-cov==7.0.0
 pytest-httpx==0.30.0
 
 # Code quality
